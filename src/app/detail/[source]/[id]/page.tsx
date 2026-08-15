@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { Play, Bookmark, Check, ChevronLeft, Tv, Eye, List, Sparkles } from 'lucide-react';
-import { PROVIDER_DISPLAY } from '@/lib/dracin';
+import { PROVIDER_DISPLAY } from '@/lib/constants';
 
 interface Episode {
   episodeNumber: number;

@@ -4,7 +4,7 @@ import React, { useEffect, useState, Suspense } from 'react';
 import Link from 'next/link';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { Play, Flame, Sparkles, Filter, ChevronLeft, ChevronRight, Layers, Search, Bookmark, Check } from 'lucide-react';
-import { PROVIDER_DISPLAY } from '@/lib/dracin';
+import { PROVIDER_DISPLAY } from '@/lib/constants';
 
 interface DramaItem {
   id: string;

@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
 import { ChevronLeft, ChevronRight, Play, List, Tv, ShieldAlert, RotateCcw, Info, Check, AutoPlay } from 'lucide-react';
 import Hls from 'hls.js';
-import { PROVIDER_DISPLAY } from '@/lib/dracin';
+import { PROVIDER_DISPLAY } from '@/lib/constants';
 
 interface Episode {
   episodeNumber: number;

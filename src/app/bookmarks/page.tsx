@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Bookmark, Play, Trash2, ChevronLeft } from 'lucide-react';
-import { PROVIDER_DISPLAY } from '@/lib/dracin';
+import { PROVIDER_DISPLAY } from '@/lib/constants';
 
 interface BookmarkItem {
   source: string;
